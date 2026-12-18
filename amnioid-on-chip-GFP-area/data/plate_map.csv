@@ -1,0 +1,37 @@
+batch,cell_line,reporter,imaging_day,chip,condition
+Batch #1,1,TJP1-GFP,25,A1,Control
+Batch #1,1,TJP1-GFP,25,A2,Control
+Batch #1,1,TJP1-GFP,25,A3,CHIR
+Batch #1,1,TJP1-GFP,25,B3,CHIR
+Batch #1,1,TJP1-GFP,25,C3,CHIR
+Batch #1,1,TJP1-GFP,25,B1,Other (not in panel)
+Batch #1,1,TJP1-GFP,25,B2,Other (not in panel)
+Batch #1,1,TJP1-GFP,25,C1,Other (not in panel)
+Batch #1,1,TJP1-GFP,25,C2,Other (not in panel)
+Batch #1,1,TJP1-GFP,25,A4,Other (not in panel)
+Batch #1,1,TJP1-GFP,25,B4,Other (not in panel)
+Batch #1,1,TJP1-GFP,25,C4,Other (not in panel)
+Batch #2,1,TJP1-GFP,25,A1,Control
+Batch #2,1,TJP1-GFP,25,A2,Control
+Batch #2,1,TJP1-GFP,25,A3,CHIR
+Batch #2,1,TJP1-GFP,25,B3,CHIR
+Batch #2,1,TJP1-GFP,25,C3,CHIR
+Batch #2,1,TJP1-GFP,25,B1,Other (not in panel)
+Batch #2,1,TJP1-GFP,25,B2,Other (not in panel)
+Batch #2,1,TJP1-GFP,25,C1,Other (not in panel)
+Batch #2,1,TJP1-GFP,25,C2,Other (not in panel)
+Batch #2,1,TJP1-GFP,25,A4,Other (not in panel)
+Batch #2,1,TJP1-GFP,25,B4,Other (not in panel)
+Batch #2,1,TJP1-GFP,25,C4,Other (not in panel)
+Batch #3,3,DSP-GFP,28,A1,CHIR
+Batch #3,3,DSP-GFP,28,A2,CHIR
+Batch #3,3,DSP-GFP,28,A3,CHIR
+Batch #3,3,DSP-GFP,28,A4,CHIR
+Batch #3,3,DSP-GFP,28,B1,Control
+Batch #3,3,DSP-GFP,28,B2,Control
+Batch #3,3,DSP-GFP,28,B3,Control
+Batch #3,3,DSP-GFP,28,B4,Control
+Batch #3,3,DSP-GFP,28,C1,Control
+Batch #3,3,DSP-GFP,28,C2,Control
+Batch #3,3,DSP-GFP,28,C3,Control
+Batch #3,3,DSP-GFP,28,C4,Control
