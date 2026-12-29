@@ -1,0 +1,9 @@
+# Versions the code was tested with (Python 3.13). Newer versions are expected to work;
+# scikit-image is pinned because later releases may remove functions that 0.26 only deprecates.
+numpy==2.5.3
+scipy==1.18.1
+pandas==3.0.5
+matplotlib==3.11.2
+scikit-image==0.26.0
+# only needed for step 1 (reading raw Nikon .nd2 files)
+nd2

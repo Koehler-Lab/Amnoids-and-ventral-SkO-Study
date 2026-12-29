@@ -1,0 +1,23 @@
+batch,cell_line,reporter,imaging_day,chip,condition,GFP_high_area_mm2,fold_of_batch_control
+Batch #1,1,TJP1-GFP,25,A3,CHIR,0.1334,5.1244
+Batch #1,1,TJP1-GFP,25,B3,CHIR,0.1949,7.4861
+Batch #1,1,TJP1-GFP,25,C3,CHIR,0.1246,4.786
+Batch #1,1,TJP1-GFP,25,A1,Control,0.0,0.0
+Batch #1,1,TJP1-GFP,25,A2,Control,0.0521,2.0
+Batch #2,1,TJP1-GFP,25,A3,CHIR,0.1811,3.1675
+Batch #2,1,TJP1-GFP,25,B3,CHIR,0.2888,5.0526
+Batch #2,1,TJP1-GFP,25,C3,CHIR,0.6301,11.0232
+Batch #2,1,TJP1-GFP,25,A1,Control,0.0385,0.6743
+Batch #2,1,TJP1-GFP,25,A2,Control,0.0758,1.3257
+Batch #3,3,DSP-GFP,28,A1,CHIR,0.442,5.5652
+Batch #3,3,DSP-GFP,28,A2,CHIR,0.4586,5.774
+Batch #3,3,DSP-GFP,28,A3,CHIR,0.4033,5.0777
+Batch #3,3,DSP-GFP,28,A4,CHIR,0.4519,5.6902
+Batch #3,3,DSP-GFP,28,B1,Control,0.1033,1.3006
+Batch #3,3,DSP-GFP,28,B2,Control,0.0631,0.7946
+Batch #3,3,DSP-GFP,28,B3,Control,0.08,1.0071
+Batch #3,3,DSP-GFP,28,B4,Control,0.2334,2.9381
+Batch #3,3,DSP-GFP,28,C1,Control,0.0737,0.9283
+Batch #3,3,DSP-GFP,28,C2,Control,0.0718,0.904
+Batch #3,3,DSP-GFP,28,C3,Control,0.0789,0.9929
+Batch #3,3,DSP-GFP,28,C4,Control,0.1467,1.8477
